@@ -1418,3 +1418,9 @@ body .hu-header .hu-header__cta:hover{background:#230914;color:#fff}
   body .hu-header .hu-header__bar{padding:10px 0}
   body .hu-header .hu-logo__img{height:38px}
 }
+
+/* 39. Call-to-action strip: optional eyebrow + supporting sentence */
+.hu-ctastrip__txt{display:flex;flex-direction:column;gap:14px;max-width:46rem}
+.hu-ctastrip__e{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ceb052}
+.hu-ctastrip__p{margin:0;max-width:44ch;font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.55;color:#e8d9cc}
+.hu-ctastrip__t{max-width:none}
