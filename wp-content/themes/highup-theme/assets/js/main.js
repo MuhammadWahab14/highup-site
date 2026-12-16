@@ -202,7 +202,7 @@
 		document.addEventListener( 'click', function ( e ) {
 			var a = e.target.closest && e.target.closest( 'a[href^="#"]' );
 			if ( ! a || a.getAttribute( 'href' ) === '#' ) { return; }
-			var t = $( a.getAttribute( 'href' ) );
+			var t = null; try { t = $( a.getAttribute( 'href' ) ); } catch ( err ) { return; }
 			if ( t ) { e.preventDefault(); lenis.scrollTo( t, { offset: -80 } ); }
 		} );
 	}
